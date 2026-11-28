@@ -1,0 +1,5 @@
+C:\Users\irax\Desktop\VIctory-NVIDIA-main\target\release\build\serde_core-ee0e7d80bd357c52\build_script_build-ee0e7d80bd357c52.d: C:\Users\irax\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\build.rs
+
+C:\Users\irax\Desktop\VIctory-NVIDIA-main\target\release\build\serde_core-ee0e7d80bd357c52\build_script_build-ee0e7d80bd357c52.exe: C:\Users\irax\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\build.rs
+
+C:\Users\irax\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\build.rs:

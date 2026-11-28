@@ -1,0 +1,1 @@
+{"rustc":15335473461698482004,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[958559760022276479,"build_script_build",false,2654062111758728682]],"local":[{"RerunIfChanged":{"output":"release\\build\\victory-shader-aae581b1efcae7ea\\output","paths":["src","Cargo.toml"]}}],"rustflags":[],"config":0,"compile_kind":0}

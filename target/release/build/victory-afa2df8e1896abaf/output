@@ -1,0 +1,4 @@
+cargo:rustc-link-arg-bins=/EXPORT:D3D12SDKVersion,DATA
+cargo:rustc-link-arg-bins=/EXPORT:D3D12SDKPath,DATA
+cargo:rustc-link-arg-bins=/DELAYLOAD:d3d12.dll
+cargo:rustc-link-arg-bins=delayimp.lib
